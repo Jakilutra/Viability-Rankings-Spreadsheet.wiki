@@ -3,3 +3,4 @@
 * Individual Ratings Display?
 * Rank/Subrank Multiplier Adjustments
 * Logarithmic versions? (under hide tags)
+* Limit ranks to a certain size or range length.
