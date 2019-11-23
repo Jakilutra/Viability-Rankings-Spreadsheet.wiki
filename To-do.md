@@ -1,3 +1,4 @@
+* Rating Proofs
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
 * Individual Ratings Display?
 * Rank/Subrank Multiplier Adjustments
