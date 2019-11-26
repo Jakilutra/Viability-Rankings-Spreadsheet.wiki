@@ -3,6 +3,7 @@
 * Number of Raters in Brackets.
 * List of nominators for each mon and nominator count in brackets.
 * Rating Figures under a hidden table of players (vertically).
+* List the questions used.
 
 ## Export & Spreadsheet
 * Rating Proofs
