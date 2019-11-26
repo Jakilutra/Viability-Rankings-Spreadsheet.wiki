@@ -1,6 +1,7 @@
 ## Export
 
-* Nomination figures and list of players.
+* Number of Raters in Brackets.
+* List of nominators for each mon and nominator count in brackets.
 * Rating Figures under a hidden table of players (vertically).
 
 ## Export & Spreadsheet
