@@ -1,8 +1,8 @@
 ## Export
 
 * Number of Raters in Brackets.
-* List of nominators for each mon and nominator count in brackets.
-* Rating Figures under a hidden table of players (vertically).
+* List of nominators for each mon and nominator count in brackets (probably under hide tags).
+* Rating Figures under a hide tag (table of raters vertically).
 * List the questions used.
 
 ## Export & Spreadsheet
