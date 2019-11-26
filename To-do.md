@@ -13,4 +13,4 @@
 * Limit ranks to a certain size or range length.
 
 ## Spreadsheet
-* Rank/Subrank Multiplier Adjustments
+* Rank/Subrank Multiplier Adjustment dropdown.
