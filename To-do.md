@@ -1,6 +1,6 @@
 ## Export
 
-* Number of Raters in Brackets.
+* Number of raters in Brackets.
 * List of nominators for each mon and nominator count in brackets (probably under hide tags).
 * Rating Figures under a hide tag (table of raters vertically).
 * List the questions used.
