@@ -1,5 +1,5 @@
-* Nomination figures
-* Rating Figures under a hidden table.
+* Nomination figures and list of players.
+* Rating Figures under a hidden table of players (vertically).
 * Rating Proofs
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
 * Individual Ratings Display?
