@@ -1,6 +1,7 @@
 ## Export
 
-* List of nominators at the top with count.
+* Centre all.
+* List of nominators at the top with count (for moves and types).
 * List of nominators for each mon and nominator count in brackets (probably under hide tags).
 * Rating Figures under a hide tag (table of raters vertically).
 * List the questions used.
