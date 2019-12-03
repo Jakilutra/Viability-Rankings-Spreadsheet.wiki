@@ -6,6 +6,7 @@
 
 ## Export & Spreadsheet
 * Rating Proofs
+* Player Weightings
 * Individual Ratings Display?
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
 * Logarithmic versions? (under hide tags)
