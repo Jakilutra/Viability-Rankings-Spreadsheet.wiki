@@ -1,7 +1,7 @@
 ## Export
 
 * List of nominators for each mon and nominator count in brackets (probably under hide tags).
-* Rating Figures under a hide tag (table of raters vertically) with weighting and 3 question fields.
+* Rating Figures under a hide tag (table of raters vertically with weighting and 3 question fields.)
 * List the questions used.
 
 ## Export & Spreadsheet
