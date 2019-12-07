@@ -19,6 +19,6 @@
 ## Other Measures
 * Read Reliance
 * Sweep Capability
-- Sweep Diversity
++ Sweep Diversity
 * Synergy Reliance
 * Synergy Enhancing
