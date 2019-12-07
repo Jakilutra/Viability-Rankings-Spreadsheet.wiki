@@ -15,3 +15,10 @@
 ## Spreadsheet
 * Rank/Subrank Multiplier Adjustment dropdown.
 * Adding/taking away columns according to size of rating list.
+
+## Other Measures
+* Read Reliance
+* Sweep Capability
+- Sweep Diversity
+* Synergy Reliance
+* Synergy Enhancing
