@@ -3,7 +3,7 @@ Welcome to the Viability-Rankings-Spreadsheet wiki!
 ## Different Measures
 * **Viability (ideal usage):** RBY Ubers & LGPE OU
 * **Luck Reliance:** RBY Ubers
-* **Read Reliance:** LGPE OU
+* **Prediction Reliance:** LGPE OU
 * **Opposition Reliance:** N/A
 * **Synergy Reliance:** N/A
 * **Synergy Providing:** N/A
