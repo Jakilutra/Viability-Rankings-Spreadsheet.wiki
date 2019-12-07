@@ -5,8 +5,8 @@
 * List the questions used.
 
 ## Export & Spreadsheet
+* Player Weightings (Do for M-Rate, P-Type Rate and M-Type Rate)
 * Rating Proofs
-* Player Weightings
 * Individual Ratings Display?
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
 * Logarithmic versions? (under hide tags)
