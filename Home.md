@@ -6,7 +6,7 @@ Welcome to the Viability-Rankings-Spreadsheet wiki!
 * **Read Reliance:** LGPE OU
 * **Opposition Reliance:** N/A
 * **Synergy Reliance:** N/A
-* **Synergy Enhancing:** N/A
+* **Synergy Providing:** N/A
 * **Timewasting:** RBY Ubers
 * **Unpredictability:** N/A
 * **Sweepability:** N/A
