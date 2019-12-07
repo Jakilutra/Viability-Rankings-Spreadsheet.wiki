@@ -14,3 +14,4 @@
 
 ## Spreadsheet
 * Rank/Subrank Multiplier Adjustment dropdown.
+* Adding/taking away columns according to size of rating list.
