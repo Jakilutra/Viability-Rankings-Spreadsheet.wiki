@@ -4,6 +4,7 @@
 * Rating Figures under a hide tag (table of raters vertically with weighting and 3 question fields.)
 
 ## Export & Spreadsheet
+* Add type icons to move ratings sheet.
 * Rating Proofs
 * Individual Ratings Display?
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
