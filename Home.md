@@ -11,3 +11,4 @@ Welcome to the Viability-Rankings-Spreadsheet wiki!
 * **Unpredictability:** N/A
 * **Sweepability:** N/A
 * **Tankability:** N/A
+* **Utility Longevity:** N/A
