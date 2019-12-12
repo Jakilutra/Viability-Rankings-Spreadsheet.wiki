@@ -4,8 +4,9 @@
 * Rating Figures under a hide tag (table of raters vertically with weighting and 3 question fields.)
 
 ## Export & Spreadsheet
+* Sort by Other Measures
 * Rating Proofs
-* Individual Ratings Display?
+* Individual Ratings Displays
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
 * Logarithmic versions? (under hide tags)
 * Limit ranks to a certain cardinality or range length.
