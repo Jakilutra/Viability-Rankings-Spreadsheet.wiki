@@ -2,7 +2,7 @@ Welcome to the Viability-Rankings-Spreadsheet wiki!
 
 ## Different Measures
 * **Viability (ideal usage):** RBY Ubers & LGPE OU?
-* **Lead Reliance:** RBY Ubers 2020
+* **Leading Reliance:** RBY Ubers 2020
 * **Luck Reliance:** RBY Ubers 2019
 * **Matchup Reliance:** RBY Ubers 2020
 * **Prediction Reliance:** LGPE OU?
