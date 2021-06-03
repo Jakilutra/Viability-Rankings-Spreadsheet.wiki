@@ -9,7 +9,7 @@
 * Individual Ratings Displays
 * Movepool category for Pokémon (restricted by move noms) and Poképool category for moves (restricted by Pokémon noms)
 * Logarithmic versions? (under hide tags)
-* Limit ranks to a certain cardinality or range length.
+* Limit ranks to a certain size or range length.
 
 ## Spreadsheet
 * Rank/Subrank Multiplier Adjustment dropdown.
